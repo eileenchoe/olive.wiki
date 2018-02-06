@@ -1,7 +1,7 @@
 Ohm Syntax:
-- [ ] Multiline Comments
+- [ ] Multiline Comments (EDDIE)
 - [ ] String Interpolation (EILEEN)
-- [ ] Support for declaring / initializing multiple variables at a time`x, y = 0, 1`
+- [ ] Support for declaring / initializing multiple variables at a time`x, y = 0, 1` (EDDIE)
 - [ ] Support for Postfix operators `x++` and `x--` (NATALIA / JUAN)
 - [ ] Bracket Notation for accessing members of vectors, tuples, strings e.g. `"olive"[0]`
 - [ ] Dot Notation for accessing members of dictionary `point.x`
