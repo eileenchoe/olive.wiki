@@ -1,6 +1,6 @@
 Ohm Syntax:
 - [ ] Multiline Comments
-- [ ] String Interpolation
+- [ ] String Interpolation (EILEEN)
 - [ ] Support for declaring / initializing multiple variables at a time`x, y = 0, 1`
 - [ ] Support for Postfix operators `x++` and `x--`
 - [ ] Bracket Notation for accessing members of vectors, tuples, strings e.g. `"olive"[0]`
