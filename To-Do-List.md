@@ -8,3 +8,7 @@ Ohm Syntax:
 - [ ] Optional Function annotations like the way that Elm does it e.g. something like `int, string -> int`
     - Idea is that if a function has an annotation, static checking of types will occur at compile time
     - No annotation -> will just produce a runtime error
+- [ ] Tuple
+- [ ] Dictionary
+- [ ] Vector
+- [ ] Matrix
