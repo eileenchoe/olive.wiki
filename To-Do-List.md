@@ -11,5 +11,5 @@ Ohm Syntax:
 - [X] Tuple (NATALIA / JUAN)
 - [X] Dictionary (NATALIA / JUAN)
 - [X] Vector (NATALIA / JUAN)
-- [ ] Matrix (NATALIA / JUAN)
+- [X] Matrix (NATALIA / JUAN)
 - [ ] Anonymous Functions
