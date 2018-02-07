@@ -12,4 +12,5 @@ Ohm Syntax:
 - [X] Dictionary (NATALIA / JUAN)
 - [X] Vector (NATALIA / JUAN)
 - [X] Matrix (NATALIA / JUAN)
+- [ ] Functions
 - [ ] Anonymous Functions(HALEY)
