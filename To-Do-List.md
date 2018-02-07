@@ -1,5 +1,4 @@
 Ohm Syntax:
-- [ ] Multiline Comments (EDDIE)
 - [ ] String Interpolation (EILEEN)
 - [ ] Support for declaring / initializing multiple variables at a time`x, y = 0, 1` (EDDIE)
 - [ ] Support for Postfix operators `x++` and `x--` (NATALIA / JUAN)
@@ -12,7 +11,10 @@ Ohm Syntax:
 - [X] Dictionary (NATALIA / JUAN)
 - [X] Vector (NATALIA / JUAN)
 - [X] Matrix (NATALIA / JUAN)
-- [ ] Functions
+- [ ] Functions (EDDIE)
 - [ ] Anonymous Functions(HALEY)
 - [ ] Implied multiplication with space `2 x`
 - [ ] Exponents / Integer Division
+
+To Do Later:
+- [ ] Multiline Comments
