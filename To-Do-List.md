@@ -14,3 +14,5 @@ Ohm Syntax:
 - [X] Matrix (NATALIA / JUAN)
 - [ ] Functions
 - [ ] Anonymous Functions(HALEY)
+- [ ] Implied multiplication with space `2 x`
+- [ ] Exponents / Integer Division
