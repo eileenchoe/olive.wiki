@@ -15,6 +15,7 @@ Ohm Syntax:
 - [ ] Anonymous Functions(HALEY)
 - [ ] Implied multiplication with space `2 x`
 - [ ] Exponents / Integer Division
+- [ ] Pattern Matching
 
 To Do Later:
 - [ ] Multiline Comments
