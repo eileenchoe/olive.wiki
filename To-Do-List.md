@@ -1,7 +1,6 @@
 Ohm Syntax:
 - [X] String Interpolation (EILEEN)
 - [ ] Support for declaring / initializing multiple variables at a time`x, y = 0, 1` (EDDIE)
-- [ ] Support for Postfix operators `x++` and `x--` (NATALIA / JUAN)
 - [ ] Bracket Notation for accessing members of vectors, tuples, strings e.g. `"olive"[0]`
 - [ ] Dot Notation for accessing members of dictionary `point.x` (HALEY)
 - [ ] Optional Function annotations like the way that Elm does it e.g. something like `int, string -> int` (EDDIE)
@@ -20,3 +19,4 @@ Ohm Syntax:
 To Do Later:
 - [ ] Multiline Comments
 - [ ] String interpolation bug for the "empty" interpolation x = ``
+- [ ] Support for `x += 1` and `x +=` (NATALIA / JUAN)
