@@ -1,6 +1,6 @@
 Ohm Syntax:
 - [X] String Interpolation (EILEEN)
-- [ ] Support for declaring / initializing multiple variables at a time`x, y = 0, 1` (EDDIE)
+- [X] Support for declaring / initializing multiple variables at a time`x, y = 0, 1` (EDDIE)
 - [ ] Bracket Notation for accessing members of vectors, tuples, strings e.g. `"olive"[0]`
 - [ ] Dot Notation for accessing members of dictionary `point.x` (HALEY)
 - [ ] Optional Function annotations like the way that Elm does it e.g. something like `int, string -> int` (EDDIE)
@@ -10,7 +10,7 @@ Ohm Syntax:
 - [X] Dictionary (NATALIA / JUAN)
 - [X] Vector (NATALIA / JUAN)
 - [X] Matrix (NATALIA / JUAN)
-- [ ] Functions (EDDIE)
+- [X] Functions (EDDIE)
 - [ ] Anonymous Functions(HALEY)
 - [ ] Exponents / Integer Division (HALEY)
 - [ ] Pattern Matching
