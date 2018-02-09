@@ -19,4 +19,4 @@ To Do Later:
 - [ ] Multiline Comments
 - [ ] String interpolation bug for the "empty" interpolation x = ``
 - [ ] Support for `x += 1` and `x +=` (NATALIA / JUAN)
-- [ ] Implied multiplication with space `2 x`
+- [ ] Implied multiplication with space `2 x` - Toal said to checkout the unicode character for invisible multiplication
