@@ -12,7 +12,7 @@ Ohm Syntax:
 - [X] Matrix (NATALIA / JUAN)
 - [ ] Functions (EDDIE)
 - [ ] Anonymous Functions(HALEY)
-- [ ] Exponents / Integer Division
+- [ ] Exponents / Integer Division (HALEY)
 - [ ] Pattern Matching
 
 To Do Later:
