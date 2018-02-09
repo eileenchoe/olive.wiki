@@ -11,7 +11,7 @@ Ohm Syntax:
 - [X] Vector (NATALIA / JUAN)
 - [X] Matrix (NATALIA / JUAN)
 - [X] Functions (EDDIE)
-- [ ] Anonymous Functions(HALEY)
+- [X] Anonymous Functions(HALEY)
 - [ ] Exponents / Integer Division (HALEY)
 - [ ] Pattern Matching
 
