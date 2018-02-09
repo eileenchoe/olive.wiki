@@ -12,7 +12,6 @@ Ohm Syntax:
 - [X] Matrix (NATALIA / JUAN)
 - [ ] Functions (EDDIE)
 - [ ] Anonymous Functions(HALEY)
-- [ ] Implied multiplication with space `2 x`
 - [ ] Exponents / Integer Division
 - [ ] Pattern Matching
 
@@ -20,3 +19,4 @@ To Do Later:
 - [ ] Multiline Comments
 - [ ] String interpolation bug for the "empty" interpolation x = ``
 - [ ] Support for `x += 1` and `x +=` (NATALIA / JUAN)
+- [ ] Implied multiplication with space `2 x`
